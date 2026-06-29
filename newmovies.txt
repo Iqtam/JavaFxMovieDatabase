@@ -98,4 +98,3 @@ The Godfather: Part III,1990,Crime,Drama,Thriller,162,Paramount Pictures,5400000
 Saving Private Ryan,1998,Drama,History,War,169,Paramount Pictures,70000000,481840909
 The Jungle Book,1967,Family,Animation,Adventure,78,Walt Disney Pictures,4000000,205843612
 The Little Mermaid,1989,Animation,Family,,83,Walt Disney Pictures,40000000,222300000
-tamim Iqbal,1,a,s,d,23,Universal Pictures,3,4
